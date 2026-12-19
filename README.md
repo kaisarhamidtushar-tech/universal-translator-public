@@ -22,6 +22,8 @@ Translate chats, Banglish, captions and lyrics. Choose the languages you want to
 
 Choose **your language** and **the language to translate into**. For Bengali to Chinese, reply **2**, then **3**. For Chinese to Vietnamese, reply **3**, then **5**.
 
+You can type your language in Latin letters. For example, with Chinese selected as your language, the review shows “Ni hao” as “你好”.
+
 ### Example
 
 Type `Ami ajke tomar sathe dekha korte chai`. Review the Bengali wording first.
