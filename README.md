@@ -8,6 +8,8 @@
 
 Developed by [Tushar Ahmed](https://github.com/kaisarhamidtushar-tech) · © 2026 Tushar Ahmed
 
+**Developer contact** · [kh.tushar22@gmail.com](mailto:kh.tushar22@gmail.com)
+
 [**Download skill ZIP · 下载技能包 · ডাউনলোড**](https://github.com/kaisarhamidtushar-tech/universal-translator-public/raw/main/universal-translator.zip)
 
 Translate chats, Banglish, captions and lyrics. Choose the languages you want to read and the one you want to write in.
