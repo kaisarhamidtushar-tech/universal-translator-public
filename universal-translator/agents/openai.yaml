@@ -1,5 +1,5 @@
 interface:
-  display_name: Universal Translator V2.3
+  display_name: Universal Translator V2.4
   short_description: Multilingual chat and lyrics by Tushar Ahmed
   default_prompt: Use $universal-translator to set up my languages.
   icon_small: assets/icon.svg

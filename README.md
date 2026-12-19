@@ -1,6 +1,6 @@
 <img src="universal-translator/assets/icon.svg" width="64" alt="Universal Translator">
 
-# Universal Translator V2.3
+# Universal Translator V2.4
 
 Developed by [Tushar Ahmed](https://github.com/kaisarhamidtushar-tech) · © 2026 Tushar Ahmed
 
@@ -14,20 +14,39 @@ Translate chats, Banglish, captions and lyrics. Choose the languages you want to
 2. In ChatGPT, where available, choose **Plugins → Skills → Add → Upload from your computer**. Select the ZIP and follow the review prompts.
 3. Select Universal Translator in a new chat and send its name alone. Answer each question with a number or language name. You can type any language even if missing from the list.
 
-| Step | Example A | Example B |
-| --- | --- | --- |
-| 1. Menu and explanation language | 3 · 简体中文 | 2 · বাংলা |
-| 2. Additional meanings | 1 · 仅中文 | 2 · English |
-| 3. Translate into | 5 · Tiếng Việt | 4 · မြန်မာ |
+Choose **your language** and **the language to translate into**. For Bengali to Chinese, reply **2**, then **3**. For Chinese to Vietnamese, reply **3**, then **5**.
 
-**Settings** lets you change languages, turn suggested replies, automatic language switching or copyable formatting on or off, or restart setup. Preferences apply to the current chat. Replies are drafts.
+### Example
+
+Type `Ami ajke tomar sathe dekha korte chai`. Review the Bengali wording first.
+
+**আমি আজকে তোমার সাথে দেখা করতে চাই।**
+
+Chinese
+```
+我今天想见你。
+```
+
+English
+```
+I want to see you today.
+```
+
+Both
+```
+我今天想见你。
+
+I want to see you today.
+```
+
+Incoming messages include an optional reply and can switch the target automatically. **Settings** shows just the two languages. Say **Translate Only** for a single translation. English is the default second copy. When translating into English, the other copy uses your language. Identical versions appear once. Preferences apply to this chat.
 
 ## 中文
 
-点击顶部的下载链接。在 ChatGPT 中打开 **Plugins → Skills → Add → Upload from your computer**，上传 ZIP 文件。单独启用 Universal Translator，依次回复 **3、1、5**，即可使用中文菜单和中文释义，把消息翻译成越南语。第二步选 **2** 可同时查看英文释义。输入“设置”即可修改。
+点击顶部的下载链接。在 ChatGPT 中打开 **Plugins → Skills → Add → Upload from your computer**，上传 ZIP 文件。启动后只需选择自己的语言和目标语言。先选 **3**，再选 **5**，即可用中文核对原意，并分别复制越南语、英语或双语消息。输入“设置”即可更改语言。
 
 ## বাংলা
 
-উপরের লিংক থেকে ZIP ডাউনলোড করে ChatGPT-তে **Plugins → Skills → Add → Upload from your computer** দিয়ে আপলোড করো। স্কিল চালু করে তিনটি প্রশ্নে একে একে **২, ২, ৪** বেছে নিলে বাংলা ও ইংরেজিতে অর্থ দেখাবে এবং মেসেজ মিয়ানমারের বার্মিজ ভাষায় অনুবাদ করবে। শুধু বাংলা অর্থ চাইলে দ্বিতীয় ধাপে **১** বেছে নাও। পরিবর্তনের জন্য **Settings** লেখো।
+উপরের ZIP ফাইলটি ডাউনলোড করে ChatGPT-তে **Plugins → Skills → Add → Upload from your computer** দিয়ে আপলোড করো। প্রথমে **২** বেছে নিলে নিজের লেখা বাংলায় যাচাই করতে পারবে। এরপর **৩** বেছে নিলে চাইনিজ ও ইংরেজি আলাদাভাবে বা একসঙ্গে কপি করতে পারবে। ভাষা বদলাতে **Settings** লেখো।
 
 [Review the instructions](universal-translator/SKILL.md) · [ChatGPT Skills help](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
