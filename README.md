@@ -1,6 +1,10 @@
 <img src="universal-translator/assets/icon.svg" width="64" alt="Universal Translator">
 
-# Universal Translator V2.4
+# Universal Translator by Tushar Ahmed
+
+*Speak Naturally. Connect Globally.*
+
+**Version 2.4**
 
 Developed by [Tushar Ahmed](https://github.com/kaisarhamidtushar-tech) · © 2026 Tushar Ahmed
 
@@ -12,7 +16,7 @@ Translate chats, Banglish, captions and lyrics. Choose the languages you want to
 
 1. Download **universal-translator.zip** above. The GitHub source archive contains extra files.
 2. In ChatGPT, where available, choose **Plugins → Skills → Add → Upload from your computer**. Select the ZIP and follow the review prompts.
-3. Select Universal Translator in a new chat and send its name alone. Answer each question with a number or language name. You can type any language even if missing from the list.
+3. Select Universal Translator by Tushar Ahmed in a new chat and send its name alone. Answer each question with a number or language name. You can type any language even if missing from the list.
 
 Choose **your language** and **the language to translate into**. For Bengali to Chinese, reply **2**, then **3**. For Chinese to Vietnamese, reply **3**, then **5**.
 
