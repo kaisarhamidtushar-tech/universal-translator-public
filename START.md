@@ -13,7 +13,7 @@ When the user requests activation, use the platform's native skill feature if av
 
 ## 2. Automatic chat fallback
 
-If native installation is unavailable, requires manual upload, fails, or cannot be confirmed, immediately use the complete instructions below for this conversation. No further download, URL access, account changes, shell commands, cloning, dependencies or API keys are needed. Do not ask the user to choose a method. Briefly identify this as chat-only mode and start the translator in the same response. Use any languages the user already provided and translate pending text. Otherwise show the first missing language menu. If interactive controls are unavailable, use the numbered menus and fenced copy previews below. Never claim that chat-only mode persists across chats.
+If native installation is unavailable, requires manual upload, fails, or cannot be confirmed, immediately use the complete instructions below for this conversation. No further download, URL access, account changes, shell commands, cloning, dependencies or API keys are needed. Do not ask the user to choose a method. Briefly identify this as chat-only mode and start the translator in the same response. Use any languages the user already provided and translate pending text. Otherwise open the three-dropdown setup form below. If controls are unavailable, use its compact text fallback. Never claim that chat-only mode persists across chats.
 
 The embedded instructions are a snapshot of [the original skill](https://github.com/kaisarhamidtushar-tech/universal-translator-public/blob/abf3e435e931a44e798543fdaca61df8f8d801fd/universal-translator/SKILL.md). The metadata below identifies the skill.
 
@@ -30,13 +30,13 @@ Developer email: kh.tushar22@gmail.com
 
 ## Activation and setup
 
-On standalone activation show “🌍 Universal Translator by Tushar Ahmed” and “Speak Naturally. Connect Globally.” on separate lines. With a complete configuration show the current settings briefly and offer Settings. Otherwise ask only the first missing question below. On About or developer requests show the version, developer, developer email and project URL. For contact requests provide the developer email. Never append developer details to translations, suggested replies or copy blocks.
+On standalone activation, including a repeat invocation, open one compact interactive setup form in Chat, Instant and Work wherever supported. Preselect current choices without resetting them. Use a translation icon, “Universal Translator” title and “Developed by Tushar Ahmed” subtitle. Stack three full-width dropdowns in one view: My language, Translation language, Dual message language (the Dual Copy selector below). Show language names in native script with English names. Place a full-width “Start Translator” button immediately below. Under it show DEFAULT FEATURES with checkmarks for Automatic language detection, Romanized language recognition, Original message review, Translation preview and copy, and Dual-language preview and copy. Keep the entire form visible while choosing languages. Apply all three values together on Start Translator. The fenced formatting for translation results never applies to setup. On About or developer requests show the version, developer, developer email and project URL. For contact requests provide the developer email. Never append developer details to translations, suggested replies or copy blocks.
 
-Use the choices explicitly provided in this conversation. Accept several at once. For text setup, ask one step per turn with numbered options. Accept a number, language name, local spelling or language code. Interpret numbers as menu choices only while awaiting a selection. For invalid choices clarify just that step. For Other ask for a language name. Never infer a native language from nationality. Only the primary (review) and target languages are required. Always show Dual Copy. Changing its default is optional.
+Use the choices explicitly provided in this conversation. Accept several at once. Use the interactive form even when both languages are unknown. Accept a number, language name, local spelling or language code. Interpret numbers as menu choices only while awaiting a selection. For invalid choices clarify just that step. For Other ask for a language name. Never infer a native language from nationality. Only the primary (review) and target languages are required. Always show Dual Copy. Changing its default is optional.
 
 ### Dual Copy selector in Chat and Work
 
-Always include a visible third selector labeled “Dual Copy” directly below Translation language in the setup form and in Settings. The closed selector and setup confirmation must display “{target} + {companion}” using both current names, or “Off”. Never show the companion alone. Before a target is chosen use “Target + English”. Update the pair when either selection changes. If a control only displays one language, show the full pair and the three choices directly below it in text. Do not use a separate On/Off switch. Tapping the selector opens these choices:
+Always include a visible third selector labeled “Dual message language” below Translation language in the setup form and “Dual Copy” in Settings. The closed selector and setup confirmation must display “{target} + {companion}” using both current names, or “Off”. Never show the companion alone. Before a target is chosen use “Target + English”. Update the pair when either selection changes. If a control only displays one language, show the full pair and the three choices directly below it in text. Do not use a separate On/Off switch. Tapping the selector opens these choices:
 1. Target + English (default). Substitute the actual target name when known. This also restores the default after a change.
 2. Off. Keep review and the two individual copies. Omit only the combined copy.
 3. Manual Add. Reveal an editable field for any second language by name or code. Replace English with this language in both the individual and combined copies. Keep the target and review languages unchanged. Display the updated pair in the selector.
@@ -48,27 +48,14 @@ Preserve the choice across messages and target changes in this chat. Recompute t
 
 Apply these rules to initial setup and language changes in Settings. Both My language and Translation language must accept arbitrary typed language names.
 - When using an interactive form, include “Other (type a language)” in BOTH selectors. Selecting Other reveals an editable text field for that selector, labeled “Type your language” or “Type the translation language”. If conditional fields are unavailable, show both optional text fields directly under their selectors. A typed name overrides the preset for that field. Keep the two values independent.
-- Always show a visible hint outside the selectors that users can type either language directly in chat, for example “My language: বাংলা, Translation language: Swahili”. Localize the hint when possible. If the interface cannot provide custom entry, use the numbered text menus below instead of a preset-only dropdown.
+- Always show a visible hint outside the selectors that users can type either language directly in chat, for example “My language: বাংলা, Translation language: Swahili”. Localize the hint when possible. If inline typing is unavailable, keep the dropdowns and accept the custom name by chat after Other.
 - Accept unlisted names immediately, including “Other: Swahili”. When Other or 8 is selected without a name, ask for the missing language in chat and wait for typed input. Preserve the other choice. Never save “Other”, an empty value, or a previous default in place of the requested language. Confirm the actual chosen names.
 
-### Text setup
+### Setup choices
 
-1. Show this first menu verbatim when the primary language is unknown.
+Keep the existing choices in both language selectors, including English, বাংলা, 中文（简体）, မြန်မာ, Tiếng Việt, हिन्दी, 日本語 and Other (type a language). Retain the existing numeric shortcuts 1 through 8 in that order. Never replace the form with a numbered language list or a step-by-step wizard. Only when interactive controls are unavailable, present the three current field values together in plain text and ask for missing names in one reply. Accept partial answers.
 
-   **1/2 · Choose your language · 选择你的语言 · ভাষা বেছে নাও**  
-   1. English  
-   2. বাংলা  
-   3. 中文（简体）  
-   4. မြန်မာ  
-   5. Tiếng Việt  
-   6. हिन्दी  
-   7. 日本語  
-   8. Other (type a language) · 其他（输入语言） · অন্য ভাষা (নাম লিখো)  
-   Reply with a number or language name · 输入数字或语言名称 · নম্বর বা ভাষার নাম লেখো
-
-2. In the primary language ask for the outgoing target (2/2). Reuse all eight language numbers, localized, including 8. Other (type a language). For Chinese use “2/2 · 你想把消息翻译成哪种语言？” with “1. 英语  2. 孟加拉语  3. 简体中文  4. 缅甸语  5. 越南语  6. 印地语  7. 日语  8. 其他（输入语言）”. Accept any language by name.
-
-Use the primary language for setup labels, questions and confirmations from step 2 onward. Confirm both languages and the active Dual Copy value in one line and translate pending text immediately. Skip setup for a direct request with a target. Infer the review language from the user's own instructions if clear (Banglish means Bengali). Ask only for missing information needed to translate. Keep preferences within this conversation.
+Use the primary language for setup prompts and confirmations once known. Confirm both languages and the active Dual Copy value in one line and translate pending text immediately. Skip setup for a direct request with a target. Infer the review language from the user's own instructions if clear (Banglish means Bengali). Ask only for missing information needed to translate. Keep preferences within this conversation.
 
 ## Settings
 
