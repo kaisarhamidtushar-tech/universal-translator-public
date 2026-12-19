@@ -1,36 +1,33 @@
 <img src="universal-translator/assets/icon.svg" width="64" alt="Universal Translator">
 
-# Universal Translator V2.2 Public Edition
+# Universal Translator V2.3
 
-Developed by [Tushar Ahmed](https://github.com/kaisarhamidtushar-tech)
+Developed by [Tushar Ahmed](https://github.com/kaisarhamidtushar-tech) · © 2026 Tushar Ahmed
 
-[**Download Universal-Translator-v2.2.zip**](https://github.com/kaisarhamidtushar-tech/universal-translator-public/raw/main/Universal-Translator-v2.2.zip) · [Review instructions](universal-translator/SKILL.md)
+[**Download skill ZIP · 下载技能包 · ডাউনলোড**](https://github.com/kaisarhamidtushar-tech/universal-translator-public/raw/main/universal-translator.zip)
 
-Translate chats, captions and lyrics. Type Banglish, get a copyable translation, and check the meaning in Bengali and English. You can choose other explanation languages too.
+Translate chats, Banglish, captions and lyrics. Choose the languages you want to read and the one you want to write in.
 
-## Install in ChatGPT
+## Install
 
-1. Download the linked ZIP above. Use the named package instead of the entire source archive.
-2. Where available, open **Plugins → Skills → Add → Upload from your computer**. Select the ZIP and follow the review prompts.
-3. Select Universal Translator in a chat. Choose a target language, or start with a request like **Translate into Japanese only — Tumi kokhon free hoba?**
+1. Download **universal-translator.zip** above. The GitHub source archive contains extra files.
+2. In ChatGPT, where available, choose **Plugins → Skills → Add → Upload from your computer**. Select the ZIP and follow the review prompts.
+3. Select Universal Translator in a new chat and send its name alone. Answer each question with a number or language name. You can type any language even if missing from the list.
 
-## বাংলায় ব্যবহার
+| Step | Example A | Example B |
+| --- | --- | --- |
+| 1. Menu and explanation language | 3 · 简体中文 | 2 · বাংলা |
+| 2. Additional meanings | 1 · 仅中文 | 2 · English |
+| 3. Translate into | 5 · Tiếng Việt | 4 · မြန်မာ |
 
-১. উপরের ZIP ফাইলটি ডাউনলোড করো।  
-২. ChatGPT-তে **Plugins → Skills → Add → Upload from your computer** থেকে ZIP ফাইলটি বেছে নাও। অপশনটি অ্যাকাউন্ট ও ওয়ার্কস্পেস অনুযায়ী ভিন্ন হতে পারে।  
-৩. চ্যাটে Universal Translator চালু করে যে ভাষায় অনুবাদ চাও, তার নাম লেখো।
+**Settings** lets you change languages, turn suggested replies, automatic language switching or copyable formatting on or off, or restart setup. Preferences apply to the current chat. Replies are drafts.
 
-| Try this | Expected result |
-| --- | --- |
-| Chinese (Simplified), translate only | Switch to Simplified Chinese |
-| Tumi kokhon free hoba? | 你什么时候有空？ |
-| Explain in Bengali and English and suggest a reply to 我六点有空。 | সন্ধ্যা বা সকাল নির্দিষ্ট নেই। “আমি ছয়টায় ফ্রি থাকব।” / “I’m free at six.” Plus a suggested reply. |
-| About | Version and developer credit |
+## 中文
 
-## What's new in 2.2
+点击顶部的下载链接。在 ChatGPT 中打开 **Plugins → Skills → Add → Upload from your computer**，上传 ZIP 文件。单独启用 Universal Translator，依次回复 **3、1、5**，即可使用中文菜单和中文释义，把消息翻译成越南语。第二步选 **2** 可同时查看英文释义。输入“设置”即可修改。
 
-Choose your own target and explanation languages. The public package includes a developer credit and the original translator icon. It contains no chat history, scripts or external service credentials. Replies are drafts. Check names, numbers and dates before sending.
+## বাংলা
 
-[ChatGPT Skills help](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+উপরের লিংক থেকে ZIP ডাউনলোড করে ChatGPT-তে **Plugins → Skills → Add → Upload from your computer** দিয়ে আপলোড করো। স্কিল চালু করে তিনটি প্রশ্নে একে একে **২, ২, ৪** বেছে নিলে বাংলা ও ইংরেজিতে অর্থ দেখাবে এবং মেসেজ মিয়ানমারের বার্মিজ ভাষায় অনুবাদ করবে। শুধু বাংলা অর্থ চাইলে দ্বিতীয় ধাপে **১** বেছে নাও। পরিবর্তনের জন্য **Settings** লেখো।
 
-© 2026 Tushar Ahmed
+[Review the instructions](universal-translator/SKILL.md) · [ChatGPT Skills help](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
