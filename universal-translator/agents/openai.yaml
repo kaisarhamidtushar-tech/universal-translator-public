@@ -1,7 +1,7 @@
 interface:
   display_name: Universal Translator by Tushar Ahmed
   short_description: Translate chats, captions and lyrics across languages
-  default_prompt: Use $universal-translator to set up my languages.
+  default_prompt: Use $universal-translator-by-tushar-ahmed to set up my languages.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

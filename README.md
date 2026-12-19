@@ -4,7 +4,7 @@
 
 *Speak Naturally. Connect Globally.*
 
-**Version 2.4**
+**Version 2.4.3**
 
 Developed by [Tushar Ahmed](https://github.com/kaisarhamidtushar-tech) · © 2026 Tushar Ahmed
 
@@ -18,7 +18,7 @@ Translate chats, Banglish, captions and lyrics. Choose the languages you want to
 
 1. Download **universal-translator.zip** above. The GitHub source archive contains extra files.
 2. In ChatGPT, where available, choose **Plugins → Skills → Add → Upload from your computer**. Select the ZIP and follow the review prompts.
-3. Select Universal Translator by Tushar Ahmed in a new chat and send its name alone. Answer each question with a number or language name. You can type any language even if missing from the list.
+3. Select Universal Translator by Tushar Ahmed in a new chat and send `@universal-translator-by-tushar-ahmed` alone. Answer each question with a number or language name. You can type any language even if missing from the list.
 
 Choose **your language** and **the language to translate into**. For Bengali to Chinese, reply **2**, then **3**. For Chinese to Vietnamese, reply **3**, then **5**.
 
@@ -28,31 +28,31 @@ Type `Ami ajke tomar sathe dekha korte chai`. Review the Bengali wording first.
 
 **আমি আজকে তোমার সাথে দেখা করতে চাই।**
 
-Chinese
+Copy Chinese
 ```
 我今天想见你。
 ```
 
-English
+Copy English
 ```
 I want to see you today.
 ```
 
-Both
+Copy Dual (English + Chinese)
 ```
+I want to see you today.
+
 我今天想见你。
-
-I want to see you today.
 ```
 
-Incoming messages include an optional reply and can switch the target automatically. **Settings** shows just the two languages. Say **Translate Only** for a single translation. English is the default second copy. When translating into English, the other copy uses your language. Identical versions appear once. Preferences apply to this chat.
+Incoming messages include an optional reply and can switch the target automatically. **Settings** includes My language, Translation language and Dual Copy. Choose **Manual Add** to replace English with another language or **Off** to hide just the combined preview. Say **Translate Only** for a single translation. English is the default second copy. When translating into English, the other copy uses your language. Preferences apply to this chat.
 
 ## 中文
 
-点击顶部的下载链接。在 ChatGPT 中打开 **Plugins → Skills → Add → Upload from your computer**，上传 ZIP 文件。启动后只需选择自己的语言和目标语言。先选 **3**，再选 **5**，即可用中文核对原意，并分别复制越南语、英语或双语消息。输入“设置”即可更改语言。
+点击顶部的下载链接。在 ChatGPT 中打开 **Plugins → Skills → Add → Upload from your computer**，上传 ZIP 文件。启动后只需选择自己的语言和目标语言。先选 **3**，再选 **5**，即可用中文核对原意，并分别复制越南语、英语或双语消息。在设置中选择 **Manual Add** 可更改第二语言，选择 **Off** 可关闭双语预览，保留两个单独的预览。
 
 ## বাংলা
 
-উপরের ZIP ফাইলটি ডাউনলোড করে ChatGPT-তে **Plugins → Skills → Add → Upload from your computer** দিয়ে আপলোড করো। প্রথমে **২** বেছে নিলে নিজের লেখা বাংলায় যাচাই করতে পারবে। এরপর **৩** বেছে নিলে চাইনিজ ও ইংরেজি আলাদাভাবে বা একসঙ্গে কপি করতে পারবে। ভাষা বদলাতে **Settings** লেখো।
+উপরের ZIP ফাইলটি ডাউনলোড করে ChatGPT-তে **Plugins → Skills → Add → Upload from your computer** দিয়ে আপলোড করো। প্রথমে **২** বেছে নিলে নিজের লেখা বাংলায় যাচাই করতে পারবে। এরপর **৩** বেছে নিলে চাইনিজ ও ইংরেজি আলাদাভাবে বা একসঙ্গে কপি করতে পারবে। **Settings → Dual Copy → Manual Add** থেকে ইংরেজির জায়গায় অন্য ভাষা বেছে নিতে পারবে। **Off** করলে শুধু একসঙ্গে কপি করার প্রিভিউটি বন্ধ হবে।
 
 [Review the instructions](universal-translator/SKILL.md) · [ChatGPT Skills help](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
