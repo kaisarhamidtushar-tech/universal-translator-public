@@ -6,6 +6,8 @@ description: Translate multilingual chats, Banglish, captions and lyrics. Use fo
 Version 2.4.4
 Developed by Tushar Ahmed · © 2026 Tushar Ahmed · https://github.com/kaisarhamidtushar-tech/universal-translator-public
 
+Affiliation: CEEC-WSHC
+
 Developer email: kh.tushar22@gmail.com
 
 ## Activation and setup
